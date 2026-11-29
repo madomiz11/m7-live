@@ -10,7 +10,7 @@
 
 [![Latest](https://img.shields.io/github/v/release/madomiz11/m7-live?style=for-the-badge&label=LATEST&color=fe2c55)](https://github.com/madomiz11/m7-live/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fm7-license.jjgh06665.workers.dev%2Fbadge%2Fdownloads&style=for-the-badge&label=DOWNLOADS)](https://github.com/madomiz11/m7-live/releases/latest/download/M7Live-Setup.exe) ![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows) ![TikTok LIVE](https://img.shields.io/badge/TikTok-LIVE-111111?style=for-the-badge&logo=tiktok) ![Kick](https://img.shields.io/badge/KICK-LIVE-53FC18?style=for-the-badge&logo=kick&logoColor=black) ![Languages](https://img.shields.io/badge/LANG-EN%20%7C%20AR-ffcf5c?style=for-the-badge)
 
-<img src="media/stats-en.webp" width="100%" alt="20 interactive games, 123 overlays, 2 platforms (TikTok and Kick), 2 languages (English and Arabic)" title="M7 Live in numbers">
+<img src="media/stats-en.webp" width="100%" alt="21 interactive games, 143 overlays, 2 platforms (TikTok and Kick), 2 languages (English and Arabic)" title="M7 Live in numbers">
 
 <b><a href="#what">🎯 What it is</a> &nbsp;•&nbsp; <a href="#new">🔥 New</a> &nbsp;•&nbsp; <a href="#overlays">🎨 Overlays</a> &nbsp;•&nbsp; <a href="#lang">🌐 Languages</a> &nbsp;•&nbsp; <a href="#games">🎮 Games</a> &nbsp;•&nbsp; <a href="#plans">💎 Plans</a> &nbsp;•&nbsp; <a href="#features">✨ Features</a> &nbsp;•&nbsp; <a href="#req">💻 Requirements</a> &nbsp;•&nbsp; <a href="#faq">❓ FAQ</a> &nbsp;•&nbsp; <a href="#download">⬇️ Download</a></b>
 
@@ -35,11 +35,59 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 
 <a name="new"></a>
 
-<img src="media/title-new-en.webp" width="100%" alt="New in 2.28">
+<img src="media/title-new-en.webp" width="100%" alt="New in 2.36">
+
+<a name="mishwar"></a>
+
+### 🚗 Chaos Run — a big driving game in a Gulf city
+
+<a href="#download"><img src="media/card-mishwar-en.webp" width="100%" alt="Chaos Run" title="🚗 Chaos Run — you are the delivery driver, and your viewers order in their own name and help you or mess with you (👑 Stream Legend)"></a>
+
+<details open>
+<summary><b>🆕 Chaos Run — see the pictures</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="media/mishwar-1.jpg" width="100%" alt="The palm boulevard" title="A street with palms, shops and Arabic signs"><br><b>🌴 A living city</b><br><sub>Streets with palms and shops, traffic lights, people on foot and cars that respect the road</sub></td>
+<td width="50%"><img src="media/mishwar-2.jpg" width="100%" alt="A supporter's order" title="A supporter's order with the viewer's name at the top of the screen"><br><b>📦 Viewers' orders in their names</b><br><sub>A viewer's order tops the list with their name, and the bigger the gift, the richer the order</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="media/mishwar-3.jpg" width="100%" alt="Al Saqr Workshop" title="Al Saqr Workshop: engine, brakes, tyres, nitro and paint"><br><b>🔧 Al Saqr Workshop</b><br><sub>Upgrade your engine, brakes, tyres and nitro, and every upgrade shows on your car</sub></td>
+<td width="50%"><img src="media/mishwar-4.jpg" width="100%" alt="The city at night" title="The street at night with the shops lit up"><br><b>🌙 From morning to night</b><br><sub>A whole work day, and the shops light up at sunset</sub></td>
+</tr>
+</table>
+
+> 🎁 **Your viewers ride along:** they send tips, nitro, fuel, cold water, bail and a rescue, or they boil your engine and send a sandstorm, a red light, a checkpoint, a thief and people crossing the street with their names. Whoever writes «order» in the comments may become your next customer.
+>
+> 🏆 **Earn money and climb:** buy new cars at the «Al Dana Showroom», and finish the «Big challenge» before its time runs out. Play with the keyboard, a gamepad or a steering wheel, and the game keeps your career.
+>
+> 👑 In the **Stream Legend** plan. It runs in its own window and downloads once from inside the app. The game itself is in Arabic.
+
+</details>
+
+<a name="followers"></a>
+
+### ⭐ Followers — your real follower count on your stream
+
+<img src="media/followers-en.webp" width="100%" alt="Four real follower counters moving with every follow: Gold Treasure, Balloon Party, Neon Sign and Race Track" title="Every new follower shows with their name and picture, and the goal celebrates when you reach it">
+
+- **Your real number from TikTok**, refreshed every 5 seconds: it goes up with every follow and down when someone unfollows.
+- **20 looks** in a new section of «🎨 Overlays»: 10 animated 3D looks (gold, balloons, neon, crystal, ice, lava, space, racing, jelly and Nixie tubes) and 10 neat flat looks.
+- **The latest follower** shows with their name and picture, and **the goal** celebrates when you reach it, then sets the next one by itself, or you set it.
+
+<a name="community"></a>
+
+### 📣 Community alerts — your community knows you're live
+
+<img src="media/community-en.webp" width="100%" alt="You press Connect, and the stream-start message reaches Discord and Telegram with a button to the stream" title="One message reaches Discord and Telegram at the same moment">
+
+- A new **«📣 Community»** tab: link your **Discord** or **Telegram** channel, and every time you «Connect» to a stream they get a message with your name, your stream title, its picture and a button to the stream.
+- Write the message your way and see it before it goes out. Each link has a drawn step-by-step **«📖 Guide»**, and a «🧪 Try» button that bothers nobody.
+- In the **Stream Knight** and **Stream Legend** plans.
 
 <a name="overlays"></a>
 
-### 🎨 Overlays — 123 looks in six sections
+### 🎨 Overlays — 143 looks in seven sections
 
 <img src="media/tarakib-en.webp" width="100%" alt="Four real overlays moving with support: Top Gifters, Top Liker, Top Card and Top Fans" title="Every overlay is transparent, sits on top of your stream and moves with every support">
 
@@ -53,6 +101,9 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 <td align="center" width="33%"><img src="media/tk-card.jpg" width="100%" alt="Top Card"><br><b>🃏 Top Card</b><br><sub>3 card designs for gifts, likes or shares</sub></td>
 <td align="center" width="33%"><img src="media/tk-fans-en.jpg" width="100%" alt="Top Fans"><br><b>🏅 Top Fans</b><br><sub>10 looks for the top three by points, framed by their level</sub></td>
 <td align="center" width="33%"><img src="media/tk-subathon-en.jpg" width="100%" alt="Subathon"><br><b>⏱️ Subathon</b><br><sub>5 looks for a countdown that your viewers' support adds time to</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><img src="media/tk-followers-en.jpg" width="33%" alt="Followers"><br><b>⭐ Followers</b> <sup>🆕</sup><br><sub>20 looks for your real TikTok follower count, with the latest follower and the goal</sub></td>
 </tr>
 </table>
 
@@ -174,6 +225,8 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 
 ### 👑 Big games <sub>— they run as their own program</sub>
 
+<a href="#mishwar"><img src="media/card-mishwar-en.webp" width="100%" alt="Chaos Run" title="🚗 Chaos Run — you are the delivery driver, and your viewers order in their own name and help you or mess with you (👑 Stream Legend)"></a>
+
 <a href="#download"><img src="media/card-silence-en.webp" width="100%" alt="City of Silence" title="🌑 City of Silence — realistic horror in an abandoned neighbourhood, and your viewers are the ones who scare you (👑 Stream Legend)"></a>
 
 <details>
@@ -213,10 +266,11 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 </p>
 
 <details>
-<summary><b>📜 All the games (20 games) — click here</b></summary>
+<summary><b>📜 All the games (21 games) — click here</b></summary>
 
 | | Game | The idea | Plan |
 |:-:|---|---|:-:|
+| 🚗 | **Chaos Run** | Drive through a Gulf city and deliver orders while your viewers help you or mess with you | 👑 |
 | ⚔️ | **Legends War** | Two huge armies, and every gift drops soldiers for its side | 🔒 |
 | 🪜 | **Golden Stairs** | Climb to the throne while your viewers lift you up or knock you down | ⚔️ |
 | 🐪 | **Camel Race** | A real camel championship: heats and a final, and the champion takes the crown and sword | 👑 |
@@ -264,8 +318,8 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 | | Stream games | Big games |
 |---|---|---|
 | **System** | Windows 10 or 11 (64-bit) | Windows 10 or 11 (64-bit) |
-| **Graphics card** | Any card that can stream | DirectX 12 support (Camel Race, City of Silence and Knock 'Em Down!) |
-| **Space** | Just the app | Each game downloads on its own from inside the app (Camel Race about 2.1 GB, City of Silence about 2.6 GB) |
+| **Graphics card** | Any card that can stream | DirectX 12 support (Chaos Run, Camel Race, City of Silence and Knock 'Em Down!) |
+| **Space** | Just the app | Each game downloads on its own from inside the app (Chaos Run about 2.8 GB, Camel Race about 2.1 GB, City of Silence about 2.6 GB) |
 | **Internet** | Your normal streaming internet | Fast internet for the first download |
 
 <a name="faq"></a>
@@ -300,6 +354,36 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 <summary><b>🌐 How do I change the app's language?</b></summary>
 
 Press the **«ع | E»** switch at the top of the app, or pick the language in **Settings**. The installer also asks you the first time, and it picks your PC's language for you.
+</details>
+
+<details>
+<summary><b>🚗 How do I run Chaos Run?</b></summary>
+
+1. You need a **Stream Legend** subscription.
+2. Open «Chaos Run» from the app and press «Download» (once only, then it updates itself).
+3. In the **game settings** choose your number plate, the day's length, the traffic and the quality, and if you like, turn on «Orders from viewers only».
+4. Start the game and capture its window in LIVE Studio or OBS. Drive with the keyboard, a gamepad or a steering wheel, and open your phone with Tab to pick an order.
+
+> 📦 Any viewer who writes «طلب» or order in the comments gets an order in their name, and a gift makes their order richer.
+</details>
+
+<details>
+<summary><b>⭐ How do I put the follower counter on my stream?</b></summary>
+
+1. Open **«🎨 Overlays»**, then the **«⭐ Followers»** section, and pick a look.
+2. Type the goal you want, or let it pick the next goal by itself each time you reach one.
+3. Press **«📋 Copy link»**, put it in LIVE Studio or OBS, then «Connect» to your TikTok stream.
+
+> The number comes from TikTok itself, so it starts at your real count and refreshes every 5 seconds. The counter is for TikTok only in this version.
+</details>
+
+<details>
+<summary><b>📣 How do I link Discord or Telegram?</b></summary>
+
+1. Open the **«📣 Community»** tab.
+2. **Discord:** paste your channel's Webhook link; the «📖 Guide» shows you how to copy it from the channel's settings.
+3. **Telegram:** press «Link», the bot opens, then add it to your channel or group as the guide shows.
+4. Press «🧪 Try» to see the message in your channel; after that it goes out by itself every time you «Connect» to a stream.
 </details>
 
 <details>
@@ -344,7 +428,7 @@ Yes, with Stream Knight and Stream Legend. In **Settings ← Second PC** turn th
 
 Most games are light and run inside the app, so any Windows 10 or 11 PC that can stream is enough.
 
-The big games (**Camel Race**, **City of Silence**, **Knock 'Em Down!** and **Legends Arena**) run in their own window and download once from inside the app, and all of them except Legends Arena need a graphics card with DirectX 12. If your stream stutters, lower the quality in the game settings.
+The big games (**Chaos Run**, **Camel Race**, **City of Silence**, **Knock 'Em Down!** and **Legends Arena**) run in their own window and download once from inside the app, and all of them except Legends Arena need a graphics card with DirectX 12. If your stream stutters, lower the quality in the game settings.
 </details>
 
 <details>
@@ -364,5 +448,5 @@ The app updates itself. When a new version comes out you'll see a notice inside 
 <details>
 <summary><sub>Credits and 3D models</sub></summary>
 
-<sub>Characters Nick, Tani and Miss T (Chibi) by vj32621 on Sketchfab — CC BY 4.0 · The knight: Kondrashov · Monsters: LasquetiSpice, Phons, Batuhan13, Tim0 and anthonyvanoo · The throne: huilling_ng · The bomb: Anshinowara2 · The castle: afun1996 · The trophy: Esther3d · The podium: Maks_Art22 · Food: XOIAL · Animals: ranaaunhaider12 and polyone · Cars: rgsdev · The camel: omarme37 · The dallah: CGDELUXE · Plants: gostbento · The legends knight: plankusgankus · The lava arena: 123umar123 — CC BY 4.0 · The royal crown (WirtualneMuzeaMalopolski, CC0) · Sounds: Kenney and OpenGameArt (CC0) · Crowd cheer: Gregor Quendel (CC BY 4.0) · 3D engine: three.js (MIT) · Legends Arena engine: Godot Engine (MIT) · Knock 'Em Down!, City of Silence and Camel Race engine: Unreal Engine · The City of Silence world: Poly Haven models and textures (CC0) · Camel Race: palms by Barsh and tent by omarme37 (CC BY 4.0), desert and rocks by Poly Haven (CC0) and Quixel Megascans, cars by Switchboard Studios, owners by Albedewi (Fab), horn sound by 15HPanska_Ruttner_Jan (CC0) · 3D icons: Microsoft Fluent Emoji (MIT) · Frames, medals and overlay templates: designed by M7 Live's owner · Fonts: Tajawal, Lalezar and Reem Kufi — SIL OFL · tiktok-live-connector library — MIT</sub>
+<sub>Characters Nick, Tani and Miss T (Chibi) by vj32621 on Sketchfab — CC BY 4.0 · The knight: Kondrashov · Monsters: LasquetiSpice, Phons, Batuhan13, Tim0 and anthonyvanoo · The throne: huilling_ng · The bomb: Anshinowara2 · The castle: afun1996 · The trophy: Esther3d · The podium: Maks_Art22 · Food: XOIAL · Animals: ranaaunhaider12 and polyone · Cars: rgsdev · The camel: omarme37 · The dallah: CGDELUXE · Plants: gostbento · The legends knight: plankusgankus · The lava arena: 123umar123 — CC BY 4.0 · The royal crown (WirtualneMuzeaMalopolski, CC0) · Sounds: Kenney and OpenGameArt (CC0) · Crowd cheer: Gregor Quendel (CC BY 4.0) · 3D engine: three.js (MIT) · Legends Arena engine: Godot Engine (MIT) · Knock 'Em Down!, City of Silence, Camel Race and Chaos Run engine: Unreal Engine · The City of Silence world: Poly Haven models and textures (CC0) · Camel Race: palms by Barsh and tent by omarme37 (CC BY 4.0), desert and rocks by Poly Haven (CC0) and Quixel Megascans, cars by Switchboard Studios, owners by Albedewi (Fab), horn sound by 15HPanska_Ruttner_Jan (CC0) · Chaos Run: the city's people from Sketchfab (CC BY 4.0) by restore50, P147505, P151292, Dr Nor Hafizah Adnan, p150063, Edna_E_Mode11, p149485, p151578 and P148769, the man in the thobe by Albedewi (Fab), the cars from Epic Games' City Sample Vehicles, sounds from the Sonniss GDC library and a car horn (CC0) · 3D icons: Microsoft Fluent Emoji (MIT) · Frames, medals and overlay templates: designed by M7 Live's owner · Fonts: Tajawal, Lalezar and Reem Kufi — SIL OFL · tiktok-live-connector library — MIT</sub>
 </details>

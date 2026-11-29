@@ -10,7 +10,7 @@
 
 [![Latest](https://img.shields.io/github/v/release/madomiz11/m7-live?style=for-the-badge&label=LATEST&color=fe2c55)](https://github.com/madomiz11/m7-live/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fm7-license.jjgh06665.workers.dev%2Fbadge%2Fdownloads&style=for-the-badge&label=DOWNLOADS)](https://github.com/madomiz11/m7-live/releases/latest/download/M7Live-Setup.exe) ![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows) ![TikTok LIVE](https://img.shields.io/badge/TikTok-LIVE-111111?style=for-the-badge&logo=tiktok) ![Kick](https://img.shields.io/badge/KICK-LIVE-53FC18?style=for-the-badge&logo=kick&logoColor=black) ![Languages](https://img.shields.io/badge/LANG-AR%20%7C%20EN-ffcf5c?style=for-the-badge)
 
-<img src="media/stats.webp" width="100%" alt="20 لعبة تفاعلية، و123 تركيبة للبث، ومنصتان (تيك توك وكيك)، ولغتان (عربي و English)" title="M7 Live بالأرقام">
+<img src="media/stats.webp" width="100%" alt="21 لعبة تفاعلية، و143 تركيبة للبث، ومنصتان (تيك توك وكيك)، ولغتان (عربي و English)" title="M7 Live بالأرقام">
 
 <b><a href="#what">🎯 ما هو</a> &nbsp;•&nbsp; <a href="#new">🔥 الجديد</a> &nbsp;•&nbsp; <a href="#tarakib">🎨 التراكيب</a> &nbsp;•&nbsp; <a href="#lang">🌐 اللغتان</a> &nbsp;•&nbsp; <a href="#games">🎮 الألعاب</a> &nbsp;•&nbsp; <a href="#plans">💎 الباقات</a> &nbsp;•&nbsp; <a href="#features">✨ المميزات</a> &nbsp;•&nbsp; <a href="#req">💻 المتطلبات</a> &nbsp;•&nbsp; <a href="#faq">❓ الأسئلة</a> &nbsp;•&nbsp; <a href="#download">⬇️ التحميل</a></b>
 
@@ -37,11 +37,59 @@
 
 <a name="new"></a>
 
-<img src="media/title-new.webp" width="100%" alt="الجديد في 2.28">
+<img src="media/title-new.webp" width="100%" alt="الجديد في 2.36">
+
+<a name="mishwar"></a>
+
+### 🚗 «مشوار الفوضى» — لعبة قيادة ضخمة في مدينة خليجية
+
+<a href="#download"><img src="media/card-mishwar.webp" width="100%" alt="مشوار الفوضى" title="🚗 مشوار الفوضى — أنت مندوب التوصيل، والمتابعون يطلبون باسمهم ويساعدونك أو يخرّبون عليك (👑 أسطورة البث)"></a>
+
+<details open>
+<summary><b>🆕 مشوار الفوضى — شاهد الصور</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="media/mishwar-1.jpg" width="100%" alt="شارع النخيل" title="شارع بالنخيل والمحلات واللوحات العربية"><br><b>🌴 مدينة حيّة</b><br><sub>شوارع بالنخيل والمحلات، وإشارات ومشاة وسيارات تحترم الطريق</sub></td>
+<td width="50%"><img src="media/mishwar-2.jpg" width="100%" alt="طلب داعم" title="طلب داعم باسم المتابع في أعلى الشاشة"><br><b>📦 طلبات المتابعين بأسمائهم</b><br><sub>طلب المتابع يظهر أول القائمة باسمه، وكلما كبرت هديته صار طلبه أغلى</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="media/mishwar-3.jpg" width="100%" alt="ورشة الصقر" title="ورشة الصقر: المحرك والفرامل والكفرات والنيترو والصبغة"><br><b>🔧 ورشة الصقر</b><br><sub>تطوّر محركك وفراملك وكفراتك ونيتروك، وكل تطوير يظهر على سيارتك</sub></td>
+<td width="50%"><img src="media/mishwar-4.jpg" width="100%" alt="المدينة في الليل" title="الشارع في الليل بأضواء المحلات"><br><b>🌙 من الصبح إلى الليل</b><br><sub>يوم عمل كامل، والمدينة تضيء محلاتها مع المغرب</sub></td>
+</tr>
+</table>
+
+> 🎁 **المتابعون جزء من المشوار:** يرسلون لك بقشيشًا ونيترو وبنزينًا وماءً باردًا وكفالة و«الفزعة»، أو يغلّون محركك ويرسلون العجّة والإشارة الحمراء ونقطة التفتيش والحرامي ومشاة يقطعون الشارع بأسمائهم. ومن يكتب «طلب» في التعليقات قد يصير زبونك القادم.
+>
+> 🏆 **اجمع فلوسك وارتقِ:** اشترِ سيارات جديدة من «معرض الدانة»، وأكمل «التحدي الكبير» قبل أن ينتهي وقته. تلعب بلوحة المفاتيح أو يد التحكم أو المقود، واللعبة تحفظ مسيرتك.
+>
+> 👑 في باقة **أسطورة البث**، وتعمل في نافذة مستقلة تُحمَّل مرة واحدة من داخل البرنامج.
+
+</details>
+
+<a name="followers"></a>
+
+### ⭐ «المتابعين» — عدد متابعيك الحقيقي على شاشة البث
+
+<img src="media/followers.webp" width="100%" alt="أربعة عدادات متابعين حقيقية تتحرك مع كل متابعة: كنز الذهب، وحفلة البالونات، ولافتة النيون، وحلبة السباق" title="كل متابعة جديدة تظهر مع اسم المتابع وصورته، والهدف يحتفل عند الوصول">
+
+- **رقمك الحقيقي من تيك توك**، يتحدّث كل 5 ثوانٍ: يزيد مع كل متابعة، وينقص إذا ألغى أحد متابعته.
+- **20 شكلًا** في قسم جديد داخل «🎨 التراكيب»: 10 أشكال ثلاثية الأبعاد بحركات (ذهب وبالونات ونيون وكريستال وجليد وحمم وفضاء وسباق وجيلي وأنابيب نيكسي)، و10 أشكال مسطّحة أنيقة.
+- **آخر متابع** يظهر باسمه وصورته، و**الهدف** يحتفل حين تصل إليه ثم يضع هدفًا جديدًا وحده، أو تحدّده أنت.
+
+<a name="community"></a>
+
+### 📣 «إشعارات المجتمع» — مجتمعك يعرف أنك بدأت البث
+
+<img src="media/community.webp" width="100%" alt="تضغط اتصال، فتصل رسالة بدء البث إلى ديسكورد وتيليغرام مع زر يدخلهم البث" title="رسالة واحدة تصل إلى ديسكورد وتيليغرام في اللحظة نفسها">
+
+- تبويب جديد **«📣 المجتمع»**: تربط قناتك في **ديسكورد** أو **تيليغرام**، ومع كل «اتصال» ببث تصلهم رسالة فيها اسمك وعنوان بثك وصورته وزر يدخلهم البث.
+- تكتب الرسالة بأسلوبك وتراها قبل الإرسال، ولكل ربط **«📖 تعليمات»** مرسومة خطوة بخطوة، وزر «🧪 جرّب» لا يزعج أحدًا.
+- في باقتي **فارس البث** و**أسطورة البث**.
 
 <a name="tarakib"></a>
 
-### 🎨 «التراكيب» — 123 شكلًا في ستة أقسام
+### 🎨 «التراكيب» — 143 شكلًا في سبعة أقسام
 
 <img src="media/tarakib.webp" width="100%" alt="أربعة أشكال حقيقية من التراكيب تتحرك مع الدعم: ملوك الدعم، والأكثر إعجابًا، والبطاقات الذهبية، وأكثر المتابعين تفاعلًا" title="كل تركيبة شفافة تضعها فوق بثّك، وتتحرك مع كل دعم">
 
@@ -55,6 +103,9 @@
 <td align="center" width="33%"><img src="media/tk-card.jpg" width="100%" alt="البطاقات الذهبية"><br><b>🃏 البطاقات الذهبية</b><br><sub>3 تصاميم بطاقات للداعمين أو اللايكات أو المشاركات</sub></td>
 <td align="center" width="33%"><img src="media/tk-fans.jpg" width="100%" alt="أكثر المتابعين تفاعلًا"><br><b>🏅 أكثر المتابعين تفاعلًا</b><br><sub>10 أشكال لأعلى ثلاثة بالنقاط، بإطار مستواهم</sub></td>
 <td align="center" width="33%"><img src="media/tk-subathon.jpg" width="100%" alt="سابثون"><br><b>⏱️ سابثون</b><br><sub>5 أشكال لموقّت يعدّ تنازليًا ويزيده دعم المتابعين</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><img src="media/tk-followers.jpg" width="33%" alt="المتابعين"><br><b>⭐ المتابعين</b> <sup>🆕</sup><br><sub>20 شكلًا لعدد متابعيك الحقيقي في تيك توك، مع آخر متابع والهدف</sub></td>
 </tr>
 </table>
 
@@ -176,6 +227,8 @@
 
 ### 👑 الألعاب الضخمة <sub>— تعمل كبرنامج مستقل</sub>
 
+<a href="#mishwar"><img src="media/card-mishwar.webp" width="100%" alt="مشوار الفوضى" title="🚗 مشوار الفوضى — أنت مندوب التوصيل، والمتابعون يطلبون باسمهم ويساعدونك أو يخرّبون عليك (👑 أسطورة البث)"></a>
+
 <a href="#download"><img src="media/card-silence.webp" width="100%" alt="مدينة الصمت" title="🌑 مدينة الصمت — رعب واقعي في حيّ مهجور، والمشاهدون هم من يخيفونك (👑 أسطورة البث)"></a>
 
 <details>
@@ -218,40 +271,40 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="media/icon-livewar.webp" width="96" alt="حرب الأساطير" title="حرب الأساطير"><br><sub><b>حرب الأساطير</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-goldenstairs.webp" width="96" alt="الدرج الذهبي" title="الدرج الذهبي"><br><sub><b>الدرج الذهبي</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-camel.webp" width="96" alt="سباق الهجن" title="سباق الهجن"><br><sub><b>سباق الهجن</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-glassbridge.webp" width="96" alt="الجسر الزجاجي" title="الجسر الزجاجي"><br><sub><b>الجسر الزجاجي</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-silence.webp" width="96" alt="مدينة الصمت" title="مدينة الصمت"><br><sub><b>مدينة الصمت</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-mishwar.webp" width="96" alt="مشوار الفوضى" title="مشوار الفوضى"><br><sub><b>مشوار الفوضى</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-livewar.webp" width="96" alt="حرب الأساطير" title="حرب الأساطير"><br><sub><b>حرب الأساطير</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-goldenstairs.webp" width="96" alt="الدرج الذهبي" title="الدرج الذهبي"><br><sub><b>الدرج الذهبي</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-camel.webp" width="96" alt="سباق الهجن" title="سباق الهجن"><br><sub><b>سباق الهجن</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-glassbridge.webp" width="96" alt="الجسر الزجاجي" title="الجسر الزجاجي"><br><sub><b>الجسر الزجاجي</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-silence.webp" width="96" alt="مدينة الصمت" title="مدينة الصمت"><br><sub><b>مدينة الصمت</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-tayeh.webp" width="96" alt="طيّحه!" title="طيّحه!"><br><sub><b>طيّحه!</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="20%"><img src="media/icon-tayeh.webp" width="96" alt="طيّحه!" title="طيّحه!"><br><sub><b>طيّحه!</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-legends.webp" width="96" alt="حلبة الأساطير" title="حلبة الأساطير"><br><sub><b>حلبة الأساطير</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-boss.webp" width="96" alt="زعيم البث" title="زعيم البث"><br><sub><b>زعيم البث</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-quiz.webp" width="96" alt="سؤال وجواب" title="سؤال وجواب"><br><sub><b>سؤال وجواب</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-bomb.webp" width="96" alt="القنبلة" title="القنبلة"><br><sub><b>القنبلة</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-legends.webp" width="96" alt="حلبة الأساطير" title="حلبة الأساطير"><br><sub><b>حلبة الأساطير</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-boss.webp" width="96" alt="زعيم البث" title="زعيم البث"><br><sub><b>زعيم البث</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-quiz.webp" width="96" alt="سؤال وجواب" title="سؤال وجواب"><br><sub><b>سؤال وجواب</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-bomb.webp" width="96" alt="القنبلة" title="القنبلة"><br><sub><b>القنبلة</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-race.webp" width="96" alt="سباق المتابعين" title="سباق المتابعين"><br><sub><b>سباق المتابعين</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-letters.webp" width="96" alt="حروف" title="حروف"><br><sub><b>حروف</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-scramble.webp" width="96" alt="رتّب الحروف" title="رتّب الحروف"><br><sub><b>رتّب الحروف</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="20%"><img src="media/icon-race.webp" width="96" alt="سباق المتابعين" title="سباق المتابعين"><br><sub><b>سباق المتابعين</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-letters.webp" width="96" alt="حروف" title="حروف"><br><sub><b>حروف</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-scramble.webp" width="96" alt="رتّب الحروف" title="رتّب الحروف"><br><sub><b>رتّب الحروف</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-chairs.webp" width="96" alt="الكراسي الموسيقية" title="الكراسي الموسيقية"><br><sub><b>الكراسي الموسيقية</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-minority.webp" width="96" alt="عكس الأغلبية" title="عكس الأغلبية"><br><sub><b>عكس الأغلبية</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="20%"><img src="media/icon-hidden.webp" width="96" alt="وش المخفي؟" title="وش المخفي؟"><br><sub><b>وش المخفي؟</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-arena.webp" width="96" alt="ساحة القتال" title="ساحة القتال"><br><sub><b>ساحة القتال</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-fortress.webp" width="96" alt="حصن الصمود" title="حصن الصمود"><br><sub><b>حصن الصمود</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-throne.webp" width="96" alt="عرش أكبر داعم" title="عرش أكبر داعم"><br><sub><b>عرش أكبر داعم</b></sub></td>
-<td align="center" width="20%"><img src="media/icon-tug.webp" width="96" alt="حرب الفريقين" title="حرب الفريقين"><br><sub><b>حرب الفريقين</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-chairs.webp" width="96" alt="الكراسي الموسيقية" title="الكراسي الموسيقية"><br><sub><b>الكراسي الموسيقية</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-minority.webp" width="96" alt="عكس الأغلبية" title="عكس الأغلبية"><br><sub><b>عكس الأغلبية</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-hidden.webp" width="96" alt="وش المخفي؟" title="وش المخفي؟"><br><sub><b>وش المخفي؟</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-arena.webp" width="96" alt="ساحة القتال" title="ساحة القتال"><br><sub><b>ساحة القتال</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-fortress.webp" width="96" alt="حصن الصمود" title="حصن الصمود"><br><sub><b>حصن الصمود</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-throne.webp" width="96" alt="عرش أكبر داعم" title="عرش أكبر داعم"><br><sub><b>عرش أكبر داعم</b></sub></td>
+<td align="center" width="14%"><img src="media/icon-tug.webp" width="96" alt="حرب الفريقين" title="حرب الفريقين"><br><sub><b>حرب الفريقين</b></sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>📜 كل الألعاب (20 لعبة) — اضغط هنا</b></summary>
+<summary><b>📜 كل الألعاب (21 لعبة) — اضغط هنا</b></summary>
 
 | | اللعبة | الفكرة | الباقة |
 |:-:|---|---|:-:|
+| 🚗 | **مشوار الفوضى** | سوّق في مدينة خليجية وسلّم الطلبات، والمتابعون يساعدونك أو يخرّبون عليك | 👑 |
 | ⚔️ | **حرب الأساطير** | جيشان ضخمان، وكل هدية تُنزل جنودًا لفريقها | 🔒 |
 | 🪜 | **الدرج الذهبي** | اصعد إلى العرش، والمتابعون بين من يرفعك ومن يُسقطك | ⚔️ |
 | 🐪 | **سباق الهجن** | بطولة هجن واقعية: أشواط ونهائي، والبطل يأخذ التاج والسيف | 👑 |
@@ -299,8 +352,8 @@
 | | ألعاب البث | الألعاب الضخمة |
 |---|---|---|
 | **النظام** | ويندوز 10 أو 11 (64-bit) | ويندوز 10 أو 11 (64-bit) |
-| **كرت الشاشة** | أي كرت يشغّل البث | يدعم DirectX 12 (سباق الهجن ومدينة الصمت وطيّحه!) |
-| **المساحة** | حجم البرنامج فقط | كل لعبة تُحمَّل وحدها من داخل البرنامج (سباق الهجن نحو 2.1 جيجا، ومدينة الصمت نحو 2.6 جيجا) |
+| **كرت الشاشة** | أي كرت يشغّل البث | يدعم DirectX 12 (مشوار الفوضى وسباق الهجن ومدينة الصمت وطيّحه!) |
+| **المساحة** | حجم البرنامج فقط | كل لعبة تُحمَّل وحدها من داخل البرنامج (مشوار الفوضى نحو 2.8 جيجا، وسباق الهجن نحو 2.1 جيجا، ومدينة الصمت نحو 2.6 جيجا) |
 | **الإنترنت** | إنترنت البث العادي | إنترنت سريع للتحميل في المرة الأولى |
 
 <a name="faq"></a>
@@ -319,6 +372,36 @@
 - أضف **Browser Source** وضع فيه رابط اللعبة الذي يظهر لك في البرنامج، أو أضف **Window Capture** لنافذة اللعبة.
 
 > ⌨️ **F11** أو نقرتان بالفأرة على اللعبة = شاشة كاملة، و**Esc** يعيدها.
+</details>
+
+<details>
+<summary><b>🚗 كيف أشغّل مشوار الفوضى؟</b></summary>
+
+1. يجب أن تكون مشتركًا في **أسطورة البث**.
+2. افتح «مشوار الفوضى» من البرنامج واضغط «تحميل» (مرة واحدة فقط، ثم تتحدّث تلقائيًا).
+3. من **إعدادات اللعبة** اختر لوحة سيارتك وطول اليوم والزحمة والجودة، وإن شئت فعّل «الطلبات من المتابعين بس».
+4. شغّل اللعبة وصوّر نافذتها في LIVE Studio أو OBS. تقود بلوحة المفاتيح أو يد التحكم أو المقود، وتفتح جوالك بزر Tab لتختار طلبًا.
+
+> 📦 أي متابع يكتب «طلب» في التعليقات يصله طلب باسمه، والهدية تجعل طلبه أغلى.
+</details>
+
+<details>
+<summary><b>⭐ كيف أضع عداد المتابعين في البث؟</b></summary>
+
+1. افتح **«🎨 التراكيب»** ثم قسم **«⭐ المتابعين»**، واختر الشكل.
+2. اكتب الهدف الذي تريده، أو اتركه يختار هدفًا جديدًا وحده كلما وصلت إليه.
+3. اضغط **«📋 نسخ الرابط»** وضعه في LIVE Studio أو OBS، ثم اضغط «اتصال» ببثّك في تيك توك.
+
+> العدد يأتي من تيك توك نفسه، فيبدأ برقمك الحقيقي ويتحدّث كل 5 ثوانٍ. والعداد لتيك توك فقط في هذه النسخة.
+</details>
+
+<details>
+<summary><b>📣 كيف أربط ديسكورد أو تيليغرام؟</b></summary>
+
+1. افتح تبويب **«📣 المجتمع»**.
+2. **ديسكورد:** الصق رابط Webhook لقناتك، وتشرح لك «📖 تعليمات» كيف تنسخه من إعدادات القناة.
+3. **تيليغرام:** اضغط «ربط»، فيفتح لك البوت، ثم أضفه إلى قناتك أو مجموعتك كما تشرح التعليمات.
+4. اضغط «🧪 جرّب» لترى الرسالة في قناتك، ثم تُرسل وحدها مع كل «اتصال» ببث.
 </details>
 
 <details>
@@ -363,7 +446,7 @@
 
 أغلب الألعاب خفيفة وتعمل داخل البرنامج، ويكفيها أي جهاز بنظام ويندوز 10 أو 11 يشغّل البث.
 
-أما الألعاب الضخمة (**سباق الهجن** و**مدينة الصمت** و**طيّحه!** و**حلبة الأساطير**) فتعمل في نافذة مستقلة وتُحمَّل مرة واحدة من داخل البرنامج، وكلها عدا حلبة الأساطير تحتاج كرت شاشة يدعم DirectX 12. وإذا تقطّع البث، خفّض الجودة من إعدادات اللعبة.
+أما الألعاب الضخمة (**مشوار الفوضى** و**سباق الهجن** و**مدينة الصمت** و**طيّحه!** و**حلبة الأساطير**) فتعمل في نافذة مستقلة وتُحمَّل مرة واحدة من داخل البرنامج، وكلها عدا حلبة الأساطير تحتاج كرت شاشة يدعم DirectX 12. وإذا تقطّع البث، خفّض الجودة من إعدادات اللعبة.
 </details>
 
 <details>
@@ -409,7 +492,7 @@
 <details>
 <summary><sub>الحقوق والمجسمات</sub></summary>
 
-<sub>الشخصيات Nick وTani وMiss T (Chibi) من تصميم vj32621 على Sketchfab — CC BY 4.0 · الفارس Kondrashov · الوحوش LasquetiSpice وPhons وBatuhan13 وTim0 وanthonyvanoo · العرش huilling_ng · القنبلة Anshinowara2 · القلعة afun1996 · الكأس Esther3d · المنصة Maks_Art22 · الأكل XOIAL · الحيوانات ranaaunhaider12 وpolyone · السيارات rgsdev · الجمل omarme37 · الدلة CGDELUXE · النباتات gostbento · فارس الأساطير plankusgankus · حلبة الحمم 123umar123 — CC BY 4.0 · التاج الملكي (WirtualneMuzeaMalopolski، CC0) · الأصوات: Kenney وOpenGameArt (CC0) · هتاف الجمهور: Gregor Quendel (CC BY 4.0) · محرك 3D: three.js (MIT) · محرك حلبة الأساطير: Godot Engine (MIT) · محرك طيّحه! ومدينة الصمت وسباق الهجن: Unreal Engine · عالم مدينة الصمت: مجسمات وخامات Poly Haven (CC0) · سباق الهجن: النخل Barsh والخيمة omarme37 (CC BY 4.0)، والصحراء والصخور Poly Haven (CC0) وQuixel Megascans، والسيارات Switchboard Studios، والملّاك Albedewi (Fab)، وصوت البوري 15HPanska_Ruttner_Jan (CC0) · الأيقونات 3D: Microsoft Fluent Emoji (MIT) · الإطارات والميداليات وقوالب التراكيب: من تصميم صاحب M7 Live · الخطوط Tajawal وLalezar وReem Kufi — SIL OFL · مكتبة tiktok-live-connector — MIT</sub>
+<sub>الشخصيات Nick وTani وMiss T (Chibi) من تصميم vj32621 على Sketchfab — CC BY 4.0 · الفارس Kondrashov · الوحوش LasquetiSpice وPhons وBatuhan13 وTim0 وanthonyvanoo · العرش huilling_ng · القنبلة Anshinowara2 · القلعة afun1996 · الكأس Esther3d · المنصة Maks_Art22 · الأكل XOIAL · الحيوانات ranaaunhaider12 وpolyone · السيارات rgsdev · الجمل omarme37 · الدلة CGDELUXE · النباتات gostbento · فارس الأساطير plankusgankus · حلبة الحمم 123umar123 — CC BY 4.0 · التاج الملكي (WirtualneMuzeaMalopolski، CC0) · الأصوات: Kenney وOpenGameArt (CC0) · هتاف الجمهور: Gregor Quendel (CC BY 4.0) · محرك 3D: three.js (MIT) · محرك حلبة الأساطير: Godot Engine (MIT) · محرك طيّحه! ومدينة الصمت وسباق الهجن ومشوار الفوضى: Unreal Engine · عالم مدينة الصمت: مجسمات وخامات Poly Haven (CC0) · سباق الهجن: النخل Barsh والخيمة omarme37 (CC BY 4.0)، والصحراء والصخور Poly Haven (CC0) وQuixel Megascans، والسيارات Switchboard Studios، والملّاك Albedewi (Fab)، وصوت البوري 15HPanska_Ruttner_Jan (CC0) · مشوار الفوضى: ناس المدينة من Sketchfab (CC BY 4.0) من تصميم restore50 وP147505 وP151292 وDr Nor Hafizah Adnan وp150063 وEdna_E_Mode11 وp149485 وp151578 وP148769، والرجل بالثوب Albedewi (Fab)، والسيارات City Sample Vehicles من Epic Games، والأصوات Sonniss GDC وبوري سيارة (CC0) · الأيقونات 3D: Microsoft Fluent Emoji (MIT) · الإطارات والميداليات وقوالب التراكيب: من تصميم صاحب M7 Live · الخطوط Tajawal وLalezar وReem Kufi — SIL OFL · مكتبة tiktok-live-connector — MIT</sub>
 </details>
 
 </div>

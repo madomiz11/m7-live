@@ -420,7 +420,7 @@ No. The stream carries on normally until you disconnect, then the free plan come
 <details>
 <summary><b>🖥️ Can I run the games from another PC?</b></summary>
 
-Yes, with Stream Knight and Stream Legend. In **Settings ← Second PC** turn the option on and open the link on the other PC (it must be on the same network). The app stays on the streaming PC, and the other PC shows the games in OBS.
+Yes, with Stream Knight and Stream Legend, and with nothing to set up. Copy the game's link from the app and open it in OBS on the other PC (it must be on the same network): the link finds the app by itself. The first time, Windows may ask on the streaming PC «Allow access»: pick **Private networks**. The app stays on the streaming PC, and the other PC shows the games in OBS.
 </details>
 
 <details>

@@ -10,7 +10,7 @@
 
 [![Latest](https://img.shields.io/github/v/release/madomiz11/m7-live?style=for-the-badge&label=LATEST&color=fe2c55)](https://github.com/madomiz11/m7-live/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fm7-license.jjgh06665.workers.dev%2Fbadge%2Fdownloads&style=for-the-badge&label=DOWNLOADS)](https://github.com/madomiz11/m7-live/releases/latest/download/M7Live-Setup.exe) ![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows) ![TikTok LIVE](https://img.shields.io/badge/TikTok-LIVE-111111?style=for-the-badge&logo=tiktok) ![Kick](https://img.shields.io/badge/KICK-LIVE-53FC18?style=for-the-badge&logo=kick&logoColor=black) ![Languages](https://img.shields.io/badge/LANG-EN%20%7C%20AR-ffcf5c?style=for-the-badge)
 
-<img src="media/stats-en.webp" width="100%" alt="21 interactive games, 143 overlays, 2 platforms (TikTok and Kick), 2 languages (English and Arabic)" title="M7 Live in numbers">
+<img src="media/stats-en.webp" width="100%" alt="34 interactive games, 143 overlays, 2 platforms (TikTok and Kick), 2 languages (English and Arabic)" title="M7 Live in numbers">
 
 <b><a href="#what">🎯 What it is</a> &nbsp;•&nbsp; <a href="#new">🔥 New</a> &nbsp;•&nbsp; <a href="#overlays">🎨 Overlays</a> &nbsp;•&nbsp; <a href="#lang">🌐 Languages</a> &nbsp;•&nbsp; <a href="#games">🎮 Games</a> &nbsp;•&nbsp; <a href="#plans">💎 Plans</a> &nbsp;•&nbsp; <a href="#features">✨ Features</a> &nbsp;•&nbsp; <a href="#req">💻 Requirements</a> &nbsp;•&nbsp; <a href="#faq">❓ FAQ</a> &nbsp;•&nbsp; <a href="#download">⬇️ Download</a></b>
 
@@ -35,7 +35,27 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 
 <a name="new"></a>
 
-<img src="media/title-new-en.webp" width="100%" alt="New in 2.36">
+<img src="media/title-new-en.webp" width="100%" alt="New in 2.37">
+
+<a name="new-games"></a>
+
+### 🎮 13 new games on a 3D stage
+
+<img src="media/new-games-en.webp" width="100%" alt="13 new games: XO, Find the Ball, Balloon Pop, Memory, Answer Race, Word Search, What's the Link?, Quiz Board, Picture Riddle, Lasso Duel, Chicken Heist, Desert Rally, Treasure Hunt" title="Real shots of the thirteen games inside the app">
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">👥<br><b>Team games</b><br><sub>❌ XO · 🎯 Quiz Board<br>🐔 Chicken Heist · 🗺️ Treasure Hunt</sub></td>
+<td width="33%" valign="top" align="center">🎉<br><b>Viewer games</b><br><sub>🎩 Find the Ball · 🎈 Balloon Pop · 🃏 Memory<br>🤠 Lasso Duel · 🏜️ Desert Rally</sub></td>
+<td width="33%" valign="top" align="center">🧠<br><b>Knowledge & words</b><br><sub>⚡ Answer Race · 🔎 Word Search<br>🧩 What's the Link? · 🖼️ Picture Riddle</sub></td>
+</tr>
+</table>
+
+> 📚 **Big content:** 6,000 questions in English and 6,000 in Arabic across 40 categories at three levels, 1,012 real photos, and hundreds of groups, themes and riddles.
+>
+> 🌐 Every game is **in English and Arabic**, **portrait and landscape**, and in **⚔️ Stream Knight**. Download them from the games store inside the app.
+
+<sub>✨ Also new in 2.36:</sub>
 
 <a name="mishwar"></a>
 
@@ -134,7 +154,7 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 <table>
 <tr>
 <td width="33%" valign="top">🔤 <b>The «ع | E» switch</b><br><sub>At the top of the app: one click, and the page comes back in the other language piece by piece, on the same tab</sub></td>
-<td width="33%" valign="top">🎮 <b>Stream games in English</b><br><sub>13 games with English questions, words and pictures, and «Letters» from A to Z</sub></td>
+<td width="33%" valign="top">🎮 <b>Stream games in English</b><br><sub>26 games with English questions, words and pictures, and «Letters» from A to Z</sub></td>
 <td width="33%" valign="top">💿 <b>Installer language</b><br><sub>The installer picks your PC's language for you, and the app opens in it from the first start</sub></td>
 </tr>
 </table>
@@ -276,7 +296,7 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 </p>
 
 <details>
-<summary><b>📜 All the games (21 games) — click here</b></summary>
+<summary><b>📜 All the games (34 games) — click here</b></summary>
 
 | | Game | The idea | Plan |
 |:-:|---|---|:-:|
@@ -301,6 +321,19 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 | 🏰 | **Last Stand Fortress** | Protect the fortress, or wreck it! | ⚔️ |
 | 👑 | **Top Supporter's Throne** | The king rules until someone takes the throne with a bigger gift | ⚔️ |
 | 🪢 | **Team Tug of War** | Gifts and likes pull the rope | ⚔️ |
+| ❌ | **XO** 🆕 | Two teams; whoever's turn it is types the cell number | ⚔️ |
+| 🎩 | **Find the Ball** 🆕 | The magician hides the ball under a cup; a wrong guess is out | ⚔️ |
+| 🎈 | **Balloon Pop** 🆕 | The decider picks whose balloon gets pumped | ⚔️ |
+| 🃏 | **Memory** 🆕 | Real photos: type the numbers of two matching cards | ⚔️ |
+| ⚡ | **Answer Race** 🆕 | 12 kinds of challenge; the fastest right answer wins | ⚔️ |
+| 🔎 | **Word Search** 🆕 | Hidden words in a grid of letters | ⚔️ |
+| 🧩 | **What's the Link?** 🆕 | 20 cards, five hidden groups: what links them? | ⚔️ |
+| 🎯 | **Quiz Board** 🆕 | The leader picks a question from the board and the team answers | ⚔️ |
+| 🖼️ | **Picture Riddle** 🆕 | Real photos that point to one answer | ⚔️ |
+| 🤠 | **Lasso Duel** 🆕 | The fastest to type the golden number throws the rope | ⚔️ |
+| 🐔 | **Chicken Heist** 🆕 | Bring the chicken to your team's pen, or steal one | ⚔️ |
+| 🏜️ | **Desert Rally** 🆕 | Every viewer gets a rally car, and likes speed it up | ⚔️ |
+| 🗺️ | **Treasure Hunt** 🆕 | Teams open chests and move along the treasure map | ⚔️ |
 
 🆓 Free · ⚔️ Stream Knight · 👑 Stream Legend · 🔒 Exclusive (opened for the streamers we choose)
 
@@ -468,5 +501,5 @@ The app updates itself. When a new version comes out you'll see a notice inside 
 <details>
 <summary><sub>Credits and 3D models</sub></summary>
 
-<sub>Characters Nick, Tani and Miss T (Chibi) by vj32621 on Sketchfab — CC BY 4.0 · The knight: Kondrashov · Monsters: LasquetiSpice, Phons, Batuhan13, Tim0 and anthonyvanoo · The throne: huilling_ng · The bomb: Anshinowara2 · The castle: afun1996 · The trophy: Esther3d · The podium: Maks_Art22 · Food: XOIAL · Animals: ranaaunhaider12 and polyone · Cars: rgsdev · The camel: omarme37 · The dallah: CGDELUXE · Plants: gostbento · The legends knight: plankusgankus · The lava arena: 123umar123 — CC BY 4.0 · The royal crown (WirtualneMuzeaMalopolski, CC0) · Sounds: Kenney and OpenGameArt (CC0) · Crowd cheer: Gregor Quendel (CC BY 4.0) · 3D engine: three.js (MIT) · Legends Arena engine: Godot Engine (MIT) · Knock 'Em Down!, City of Silence, Camel Race and Chaos Run engine: Unreal Engine · The City of Silence world: Poly Haven models and textures (CC0) · Camel Race: palms by Barsh and tent by omarme37 (CC BY 4.0), desert and rocks by Poly Haven (CC0) and Quixel Megascans, cars by Switchboard Studios, owners by Albedewi (Fab), horn sound by 15HPanska_Ruttner_Jan (CC0) · Chaos Run: the city's people from Sketchfab (CC BY 4.0) by restore50, P147505, P151292, Dr Nor Hafizah Adnan, p150063, Edna_E_Mode11, p149485, p151578 and P148769, the man in the thobe by Albedewi (Fab), the cars from Epic Games' City Sample Vehicles, sounds from the Sonniss GDC library and a car horn (CC0) · 3D icons: Microsoft Fluent Emoji (MIT) · Frames, medals and overlay templates: designed by M7 Live's owner · Fonts: Tajawal, Lalezar and Reem Kufi — SIL OFL · tiktok-live-connector library — MIT</sub>
+<sub>Characters Nick, Tani and Miss T (Chibi) by vj32621 on Sketchfab — CC BY 4.0 · The knight: Kondrashov · Monsters: LasquetiSpice, Phons, Batuhan13, Tim0 and anthonyvanoo · The throne: huilling_ng · The bomb: Anshinowara2 · The castle: afun1996 · The trophy: Esther3d · The podium: Maks_Art22 · Food: XOIAL · Animals: ranaaunhaider12 and polyone · Cars: rgsdev · The camel: omarme37 · The dallah: CGDELUXE · Plants: gostbento · The legends knight: plankusgankus · The lava arena: 123umar123 — CC BY 4.0 · The royal crown (WirtualneMuzeaMalopolski, CC0) · Sounds: Kenney and OpenGameArt (CC0) · Crowd cheer: Gregor Quendel (CC BY 4.0) · 3D engine: three.js (MIT) · Legends Arena engine: Godot Engine (MIT) · Knock 'Em Down!, City of Silence, Camel Race and Chaos Run engine: Unreal Engine · The City of Silence world: Poly Haven models and textures (CC0) · Camel Race: palms by Barsh and tent by omarme37 (CC BY 4.0), desert and rocks by Poly Haven (CC0) and Quixel Megascans, cars by Switchboard Studios, owners by Albedewi (Fab), horn sound by 15HPanska_Ruttner_Jan (CC0) · Chaos Run: the city's people from Sketchfab (CC BY 4.0) by restore50, P147505, P151292, Dr Nor Hafizah Adnan, p150063, Edna_E_Mode11, p149485, p151578 and P148769, the man in the thobe by Albedewi (Fab), the cars from Epic Games' City Sample Vehicles, sounds from the Sonniss GDC library and a car horn (CC0) · The thirteen new games: models by Quaternius and Poly Haven (CC0) and free photos (CC0 and public domain), with each game's sources in its files · 3D icons: Microsoft Fluent Emoji (MIT) · Frames, medals and overlay templates: designed by M7 Live's owner · Fonts: Tajawal, Lalezar and Reem Kufi — SIL OFL · tiktok-live-connector library — MIT</sub>
 </details>

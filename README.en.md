@@ -65,6 +65,16 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 
 </details>
 
+<a name="floatchat"></a>
+
+### 💬 Floating chat window — your stream's chat over any game
+
+<img src="media/floatchat-en.jpg" width="100%" alt="A see-through window over the Chaos Run game showing viewers' comments, gifts and likes" title="Only the messages show, and the mouse goes through the window to the game">
+
+- A window with no frame and no background, above every other window, and **the mouse goes through it** so you play as usual. Drag it by a small mark at its top and size it from its corner.
+- **Pick what it shows and how it looks:** comments, gifts, likes, follows, shares and joins, the background strength, font size, number of messages and when they fade.
+- **🙈 Hidden from the stream:** you see it and your viewers don't, even when you capture the whole screen. Show it from «⚙️ Settings» or with **Ctrl + Shift + C**.
+
 <a name="followers"></a>
 
 ### ⭐ Followers — your real follower count on your stream
@@ -384,6 +394,16 @@ Press the **«ع | E»** switch at the top of the app, or pick the language in *
 2. **Discord:** paste your channel's Webhook link; the «📖 Guide» shows you how to copy it from the channel's settings.
 3. **Telegram:** press «Link», the bot opens, then add it to your channel or group as the guide shows.
 4. Press «🧪 Try» to see the message in your channel; after that it goes out by itself every time you «Connect» to a stream.
+</details>
+
+<details>
+<summary><b>💬 How do I use the floating chat window?</b></summary>
+
+1. Open **«⚙️ Settings»**, find the **«💬 Floating chat window»** box and press «👁️ Show the window» (or Ctrl + Shift + C).
+2. Drag it by the small mark at its top to where you want it, size it from its corner, then turn on «🔒 Lock its place».
+3. Pick what it shows and how it looks in the same box; the window changes in front of you.
+
+> With «🙈 Hidden from the stream» it doesn't show in OBS or LIVE Studio (Windows 10 version 2004 or newer). Games in «exclusive full screen» cover it: run them «borderless windowed».
 </details>
 
 <details>

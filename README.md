@@ -10,7 +10,7 @@
 
 [![Latest](https://img.shields.io/github/v/release/madomiz11/m7-live?style=for-the-badge&label=LATEST&color=fe2c55)](https://github.com/madomiz11/m7-live/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fm7-license.jjgh06665.workers.dev%2Fbadge%2Fdownloads&style=for-the-badge&label=DOWNLOADS)](https://github.com/madomiz11/m7-live/releases/latest/download/M7Live-Setup.exe) ![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows) ![TikTok LIVE](https://img.shields.io/badge/TikTok-LIVE-111111?style=for-the-badge&logo=tiktok) ![Kick](https://img.shields.io/badge/KICK-LIVE-53FC18?style=for-the-badge&logo=kick&logoColor=black) ![Languages](https://img.shields.io/badge/LANG-AR%20%7C%20EN-ffcf5c?style=for-the-badge)
 
-<img src="media/stats.webp" width="100%" alt="21 لعبة تفاعلية، و143 تركيبة للبث، ومنصتان (تيك توك وكيك)، ولغتان (عربي و English)" title="M7 Live بالأرقام">
+<img src="media/stats.webp" width="100%" alt="34 لعبة تفاعلية، و143 تركيبة للبث، ومنصتان (تيك توك وكيك)، ولغتان (عربي و English)" title="M7 Live بالأرقام">
 
 <b><a href="#what">🎯 ما هو</a> &nbsp;•&nbsp; <a href="#new">🔥 الجديد</a> &nbsp;•&nbsp; <a href="#tarakib">🎨 التراكيب</a> &nbsp;•&nbsp; <a href="#lang">🌐 اللغتان</a> &nbsp;•&nbsp; <a href="#games">🎮 الألعاب</a> &nbsp;•&nbsp; <a href="#plans">💎 الباقات</a> &nbsp;•&nbsp; <a href="#features">✨ المميزات</a> &nbsp;•&nbsp; <a href="#req">💻 المتطلبات</a> &nbsp;•&nbsp; <a href="#faq">❓ الأسئلة</a> &nbsp;•&nbsp; <a href="#download">⬇️ التحميل</a></b>
 
@@ -37,7 +37,27 @@
 
 <a name="new"></a>
 
-<img src="media/title-new.webp" width="100%" alt="الجديد في 2.36">
+<img src="media/title-new.webp" width="100%" alt="الجديد في 2.37">
+
+<a name="new-games"></a>
+
+### 🎮 13 لعبة جديدة على مسرح ثلاثي الأبعاد
+
+<img src="media/new-games.webp" width="100%" alt="13 لعبة جديدة: إكس أو، أين الكرة؟، فرقعة البالون، الذاكرة، سباق الأجوبة، صيد الكلمات، ما الرابط؟، لوحة الأسئلة، لغز الصور، مبارزة الحبال، سرقة الدجاج، رالي الصحراء، رحلة الكنز" title="لقطات حقيقية من الألعاب الثلاث عشرة داخل البرنامج">
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">👥<br><b>ألعاب الفرق</b><br><sub>❌ إكس أو · 🎯 لوحة الأسئلة<br>🐔 سرقة الدجاج · 🗺️ رحلة الكنز</sub></td>
+<td width="33%" valign="top" align="center">🎉<br><b>ألعاب المتابعين</b><br><sub>🎩 أين الكرة؟ · 🎈 فرقعة البالون · 🃏 الذاكرة<br>🤠 مبارزة الحبال · 🏜️ رالي الصحراء</sub></td>
+<td width="33%" valign="top" align="center">🧠<br><b>المعرفة والكلمات</b><br><sub>⚡ سباق الأجوبة · 🔎 صيد الكلمات<br>🧩 ما الرابط؟ · 🖼️ لغز الصور</sub></td>
+</tr>
+</table>
+
+> 📚 **محتوى ضخم:** 6,000 سؤال بالعربية و6,000 بالإنجليزية في 40 قسمًا بثلاثة مستويات، و1,012 صورة حقيقية، ومئات المجموعات والمواضيع والألغاز.
+>
+> 🌐 كل لعبة **بالعربية والإنجليزية**، وبالشاشة **الطولية والعرضية**، وفي باقة **⚔️ فارس البث**. تُحمَّل من متجر الألعاب داخل البرنامج.
+
+<sub>✨ وجديد 2.36 أيضًا:</sub>
 
 <a name="mishwar"></a>
 
@@ -136,7 +156,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">🔤 <b>زر «ع | E»</b><br><sub>في أعلى البرنامج: ضغطة واحدة، والصفحة تعود باللغة الأخرى قطعة بعد قطعة، في التبويب نفسه</sub></td>
-<td width="33%" valign="top">🎮 <b>ألعاب البث بالإنجليزية</b><br><sub>13 لعبة بأسئلة وكلمات وصور إنجليزية، و«حروف» بالحروف من A إلى Z</sub></td>
+<td width="33%" valign="top">🎮 <b>ألعاب البث بالإنجليزية</b><br><sub>26 لعبة بأسئلة وكلمات وصور إنجليزية، و«حروف» بالحروف من A إلى Z</sub></td>
 <td width="33%" valign="top">💿 <b>لغة التثبيت</b><br><sub>المثبّت يختار لغة جهازك تلقائيًا، والبرنامج يفتح بها من أول مرة</sub></td>
 </tr>
 </table>
@@ -310,7 +330,7 @@
 </table>
 
 <details>
-<summary><b>📜 كل الألعاب (21 لعبة) — اضغط هنا</b></summary>
+<summary><b>📜 كل الألعاب (34 لعبة) — اضغط هنا</b></summary>
 
 | | اللعبة | الفكرة | الباقة |
 |:-:|---|---|:-:|
@@ -335,6 +355,19 @@
 | 🏰 | **حصن الصمود** | احموا الحصن، أو خرّبوه! | ⚔️ |
 | 👑 | **عرش أكبر داعم** | الملك يحكم حتى يُسقطه أحد بهدية أكبر | ⚔️ |
 | 🪢 | **حرب الفريقين** | الهدايا واللايكات تسحب الحبل | ⚔️ |
+| ❌ | **إكس أو** 🆕 | فريقان، وصاحب الدور يكتب رقم المربع | ⚔️ |
+| 🎩 | **أين الكرة؟** 🆕 | الساحر يخبّئ الكرة تحت كوب، ومن يخطئ يخرج | ⚔️ |
+| 🎈 | **فرقعة البالون** 🆕 | صاحب القرار يختار من تُنفخ بالونته | ⚔️ |
+| 🃏 | **الذاكرة** 🆕 | صور حقيقية: اكتب رقمي بطاقتين متطابقتين | ⚔️ |
+| ⚡ | **سباق الأجوبة** 🆕 | 12 نوعًا من التحديات، وأسرع جواب صحيح يفوز | ⚔️ |
+| 🔎 | **صيد الكلمات** 🆕 | كلمات مخفية في شبكة حروف | ⚔️ |
+| 🧩 | **ما الرابط؟** 🆕 | 20 بطاقة فيها خمس مجموعات، فما الذي يجمعها؟ | ⚔️ |
+| 🎯 | **لوحة الأسئلة** 🆕 | القائد يختار سؤالًا من اللوحة وفريقه يجيب | ⚔️ |
+| 🖼️ | **لغز الصور** 🆕 | صور حقيقية تدل على جواب واحد | ⚔️ |
+| 🤠 | **مبارزة الحبال** 🆕 | أسرع من يكتب الرقم الذهبي يرمي الحبل | ⚔️ |
+| 🐔 | **سرقة الدجاج** 🆕 | أوصل الدجاجة إلى حظيرة فريقك، أو اسرق | ⚔️ |
+| 🏜️ | **رالي الصحراء** 🆕 | لكل متابع سيارة رالي، واللايكات تسرّعها | ⚔️ |
+| 🗺️ | **رحلة الكنز** 🆕 | الفرق تفتح الصناديق وتتقدّم على خريطة الكنز | ⚔️ |
 
 🆓 مجانية · ⚔️ فارس البث · 👑 أسطورة البث · 🔒 حصرية (تُفتح لمن نختاره)
 
@@ -512,7 +545,7 @@
 <details>
 <summary><sub>الحقوق والمجسمات</sub></summary>
 
-<sub>الشخصيات Nick وTani وMiss T (Chibi) من تصميم vj32621 على Sketchfab — CC BY 4.0 · الفارس Kondrashov · الوحوش LasquetiSpice وPhons وBatuhan13 وTim0 وanthonyvanoo · العرش huilling_ng · القنبلة Anshinowara2 · القلعة afun1996 · الكأس Esther3d · المنصة Maks_Art22 · الأكل XOIAL · الحيوانات ranaaunhaider12 وpolyone · السيارات rgsdev · الجمل omarme37 · الدلة CGDELUXE · النباتات gostbento · فارس الأساطير plankusgankus · حلبة الحمم 123umar123 — CC BY 4.0 · التاج الملكي (WirtualneMuzeaMalopolski، CC0) · الأصوات: Kenney وOpenGameArt (CC0) · هتاف الجمهور: Gregor Quendel (CC BY 4.0) · محرك 3D: three.js (MIT) · محرك حلبة الأساطير: Godot Engine (MIT) · محرك طيّحه! ومدينة الصمت وسباق الهجن ومشوار الفوضى: Unreal Engine · عالم مدينة الصمت: مجسمات وخامات Poly Haven (CC0) · سباق الهجن: النخل Barsh والخيمة omarme37 (CC BY 4.0)، والصحراء والصخور Poly Haven (CC0) وQuixel Megascans، والسيارات Switchboard Studios، والملّاك Albedewi (Fab)، وصوت البوري 15HPanska_Ruttner_Jan (CC0) · مشوار الفوضى: ناس المدينة من Sketchfab (CC BY 4.0) من تصميم restore50 وP147505 وP151292 وDr Nor Hafizah Adnan وp150063 وEdna_E_Mode11 وp149485 وp151578 وP148769، والرجل بالثوب Albedewi (Fab)، والسيارات City Sample Vehicles من Epic Games، والأصوات Sonniss GDC وبوري سيارة (CC0) · الأيقونات 3D: Microsoft Fluent Emoji (MIT) · الإطارات والميداليات وقوالب التراكيب: من تصميم صاحب M7 Live · الخطوط Tajawal وLalezar وReem Kufi — SIL OFL · مكتبة tiktok-live-connector — MIT</sub>
+<sub>الشخصيات Nick وTani وMiss T (Chibi) من تصميم vj32621 على Sketchfab — CC BY 4.0 · الفارس Kondrashov · الوحوش LasquetiSpice وPhons وBatuhan13 وTim0 وanthonyvanoo · العرش huilling_ng · القنبلة Anshinowara2 · القلعة afun1996 · الكأس Esther3d · المنصة Maks_Art22 · الأكل XOIAL · الحيوانات ranaaunhaider12 وpolyone · السيارات rgsdev · الجمل omarme37 · الدلة CGDELUXE · النباتات gostbento · فارس الأساطير plankusgankus · حلبة الحمم 123umar123 — CC BY 4.0 · التاج الملكي (WirtualneMuzeaMalopolski، CC0) · الأصوات: Kenney وOpenGameArt (CC0) · هتاف الجمهور: Gregor Quendel (CC BY 4.0) · محرك 3D: three.js (MIT) · محرك حلبة الأساطير: Godot Engine (MIT) · محرك طيّحه! ومدينة الصمت وسباق الهجن ومشوار الفوضى: Unreal Engine · عالم مدينة الصمت: مجسمات وخامات Poly Haven (CC0) · سباق الهجن: النخل Barsh والخيمة omarme37 (CC BY 4.0)، والصحراء والصخور Poly Haven (CC0) وQuixel Megascans، والسيارات Switchboard Studios، والملّاك Albedewi (Fab)، وصوت البوري 15HPanska_Ruttner_Jan (CC0) · مشوار الفوضى: ناس المدينة من Sketchfab (CC BY 4.0) من تصميم restore50 وP147505 وP151292 وDr Nor Hafizah Adnan وp150063 وEdna_E_Mode11 وp149485 وp151578 وP148769، والرجل بالثوب Albedewi (Fab)، والسيارات City Sample Vehicles من Epic Games، والأصوات Sonniss GDC وبوري سيارة (CC0) · الألعاب الثلاث عشرة الجديدة: مجسمات Quaternius وPoly Haven (CC0) وصور حرة (CC0 والملكية العامة)، ومصادر كل لعبة في ملفاتها · الأيقونات 3D: Microsoft Fluent Emoji (MIT) · الإطارات والميداليات وقوالب التراكيب: من تصميم صاحب M7 Live · الخطوط Tajawal وLalezar وReem Kufi — SIL OFL · مكتبة tiktok-live-connector — MIT</sub>
 </details>
 
 </div>

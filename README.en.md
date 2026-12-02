@@ -73,7 +73,7 @@ A Windows app that links your TikTok or Kick LIVE to **3D** games running on you
 
 - A window with no frame and no background, above every other window, and **the mouse goes through it** so you play as usual. Drag it by a small mark at its top and size it from its corner.
 - **Pick what it shows and how it looks:** comments, gifts, likes, follows, shares and joins, the background strength, font size, number of messages and when they fade.
-- **🙈 Hidden from the stream:** you see it and your viewers don't, even when you capture the whole screen. Show it from «⚙️ Settings» or with **Ctrl + Shift + C**.
+- **🙈 Hidden from the stream:** you see it and your viewers don't, even when you capture the whole screen. Show it from «⚙️ Settings» or with a shortcut you choose (**Ctrl + Alt + C** by default).
 
 <a name="followers"></a>
 
@@ -399,7 +399,7 @@ Press the **«ع | E»** switch at the top of the app, or pick the language in *
 <details>
 <summary><b>💬 How do I use the floating chat window?</b></summary>
 
-1. Open **«⚙️ Settings»**, find the **«💬 Floating chat window»** box and press «👁️ Show the window» (or Ctrl + Shift + C).
+1. Open **«⚙️ Settings»**, find the **«💬 Floating chat window»** box and press «👁️ Show the window» (or Ctrl + Alt + C). Change the shortcut with «🎹 Record your shortcut».
 2. Drag it by the small mark at its top to where you want it, size it from its corner, then turn on «🔒 Lock its place».
 3. Pick what it shows and how it looks in the same box; the window changes in front of you.
 
